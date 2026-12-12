@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05010A,45:1A0524,100:FF2E97&height=260&section=header&text=Ay%C5%9Fe+Y%C4%B1ld%C4%B1z&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%3C%2F%3E+Full+Stack+Developer+%3C%2F%3E&descAlignY=60&descSize=20" width="100%" alt="Ayşe Yıldız" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=FF2E97&center=true&vCenter=true&width=720&height=50&lines=%24+whoami+%E2%86%92+Ay%C5%9Fe%2C+Full+Stack+Developer;%24+sudo+make+it+%E2%86%92+beautiful+%26+bulletproof;%24+stack+%E2%86%92+React+%7C+.NET+%7C+SQL;%24+status+%E2%86%92+open_to_work+%3D+true" alt="typing" />
+<img src="https://raw.githubusercontent.com/ayseyildiztr/ayseyldztr/main/assets/header.svg" width="100%" alt="Ayşe Yıldız - Full Stack Developer" />
 
 <br>
 
@@ -84,7 +82,12 @@ const ayse = {
 
 ## `> cd ~/now` 🌱
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1400&color=FF2E97&vCenter=true&width=760&height=45&lines=%24+git+status;%2B+React+ve+.NET+ile+u%C3%A7tan+uca+projeler+geli%C5%9Ftiriyorum;%2B+Temiz%2C+okunabilir+kod+yazmaya+odaklan%C4%B1yorum;%2B+Ekibe+kat%C4%B1lacak+bir+Full+Stack+Developer+arayanlarla+tan%C4%B1%C5%9Fmak+isterim;%23+coffee.level+%3D+100%25" alt="now" />
+```diff
++ React ve .NET ile uçtan uca projeler geliştiriyorum
++ Temiz, okunabilir kod yazmaya odaklanıyorum
++ Ekibe katılacak bir Full Stack Developer arayanlarla tanışmak isterim
+# ☕ Yanımda her zaman bir kahve var
+```
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:05010A,50:FF2E97,100:05010A&height=2" width="100%" alt="" />
@@ -99,6 +102,8 @@ Bir projen, ekibine katılacak bir geliştirici ihtiyacın ya da sadece bir sohb
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-00E5FF?style=for-the-badge&logo=linkedin&logoColor=0D1117&labelColor=0D1117)](https://www.linkedin.com/in/ay%C5%9Fe-yildiz-326040322/)
 [![E-posta](https://img.shields.io/badge/ayseyldztrr@gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:ayseyldztrr@gmail.com)
 [![Portfolyo](https://img.shields.io/badge/Portfolyo-FF2E97?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://ayseyildiztr.github.io)
+
+<br>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=8B949E&center=true&vCenter=true&width=520&height=30&lines=while+%28alive%29+%7B+code%28%29%3B+coffee%28%29%3B+repeat%28%29%3B+%7D" alt="footer" />
 
